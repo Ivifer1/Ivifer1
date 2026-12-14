@@ -19,8 +19,6 @@ También entrené un clasificador que combina imagen y texto para detectar discu
 
 Uso **Codex como agente, Claude Code, Gentle AI y OpenCode** como apoyo al desarrollo. Documento el código, las decisiones y los resultados en cada repositorio.
 
-**Busco una pasantía** donde aportar y seguir aprendiendo sobre desarrollo de software, IA y datos.
-
 <br>
 
 ## Con qué trabajo
