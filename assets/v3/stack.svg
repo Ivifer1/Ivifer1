@@ -7,46 +7,48 @@
 <rect x="0.75" y="0.75" width="1186.5" height="512.5" rx="13.5" fill="none" stroke="#2B3240" stroke-width="1.5"/>
 <rect x="36" y="36" width="357" height="210" rx="10" fill="#1B202B" stroke="#2B3240" stroke-width="1.3"/>
 <rect x="36" y="58" width="3" height="26" fill="#8C9BFF"/>
-<text x="58" y="78" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#E8ECF2">Datos</text>
-<text x="58" y="116" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">Python</text>
-<text x="58" y="141" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">Pandas</text>
-<text x="58" y="166" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">ETL y ELT</text>
-<text x="58" y="191" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">Apache Airflow</text>
-<text x="58" y="216" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">n8n</text>
+<text x="58" y="78" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#E8ECF2">Backend y APIs</text>
+<text x="58" y="116" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">TypeScript · Node.js</text>
+<text x="58" y="141" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">NestJS · APIs REST</text>
+<text x="58" y="166" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">MongoDB · Mongoose</text>
+<text x="58" y="191" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">Autenticación JWT</text>
+<text x="58" y="216" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">Python · SQL</text>
 <rect x="415" y="36" width="357" height="210" rx="10" fill="#1B202B" stroke="#2B3240" stroke-width="1.3"/>
 <rect x="415" y="58" width="3" height="26" fill="#8C9BFF"/>
-<text x="437" y="78" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#E8ECF2">IA y machine learning</text>
-<text x="437" y="116" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">PyTorch</text>
-<text x="437" y="141" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">Transformers (DistilBERT)</text>
-<text x="437" y="166" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">torchvision (ResNet50)</text>
-<text x="437" y="191" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">scikit-learn</text>
-<text x="437" y="216" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">Google Colab</text>
+<text x="437" y="78" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#E8ECF2">Arquitectura y pruebas</text>
+<text x="437" y="116" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">Clean Architecture · SOLID</text>
+<text x="437" y="141" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">Jest · Given/When/Then</text>
+<text x="437" y="166" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">Object Mother · Testing API</text>
+<text x="437" y="191" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">Pruebas de integración</text>
+<text x="437" y="216" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">Pruebas de arquitectura</text>
 <rect x="794" y="36" width="357" height="210" rx="10" fill="#1B202B" stroke="#2B3240" stroke-width="1.3"/>
 <rect x="794" y="58" width="3" height="26" fill="#8C9BFF"/>
-<text x="816" y="78" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#E8ECF2">Bases de datos</text>
-<text x="816" y="116" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">PostgreSQL y PL/pgSQL</text>
-<text x="816" y="141" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">MySQL</text>
-<text x="816" y="166" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">Modelado ER y 3NF</text>
-<text x="816" y="191" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">Esquema estrella</text>
-<text x="816" y="216" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">SQL</text>
+<text x="816" y="78" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#E8ECF2">IA y machine learning</text>
+<text x="816" y="116" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">PyTorch · Transformers</text>
+<text x="816" y="141" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">ResNet50 · DistilBERT</text>
+<text x="816" y="166" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">scikit-learn</text>
+<text x="816" y="191" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">Fusión de imagen y texto</text>
+<text x="816" y="216" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">Entrenamiento y evaluación</text>
 <rect x="36" y="268" width="357" height="210" rx="10" fill="#1B202B" stroke="#2B3240" stroke-width="1.3"/>
 <rect x="36" y="290" width="3" height="26" fill="#8C9BFF"/>
-<text x="58" y="310" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#E8ECF2">Nube y contenedores</text>
-<text x="58" y="348" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">AWS (EC2, S3, IAM)</text>
-<text x="58" y="373" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">Docker</text>
-<text x="58" y="398" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">Docker Compose</text>
+<text x="58" y="310" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#E8ECF2">Datos y automatización</text>
+<text x="58" y="348" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">PostgreSQL · MySQL</text>
+<text x="58" y="373" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">Pandas · ETL/ELT</text>
+<text x="58" y="398" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">Apache Airflow · n8n · Make</text>
+<text x="58" y="423" font-family="system-ui, Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">Modelado relacional y dimensional</text>
+<text x="58" y="448" font-family="system-ui, Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">Streamlit · Metabase</text>
 <rect x="415" y="268" width="357" height="210" rx="10" fill="#1B202B" stroke="#2B3240" stroke-width="1.3"/>
 <rect x="415" y="290" width="3" height="26" fill="#8C9BFF"/>
-<text x="437" y="310" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#E8ECF2">Visualización</text>
-<text x="437" y="348" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">Streamlit</text>
-<text x="437" y="373" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">Metabase</text>
-<text x="437" y="398" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">Power BI</text>
-<text x="437" y="423" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">Looker Studio</text>
+<text x="437" y="310" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#E8ECF2">Nube y despliegue</text>
+<text x="437" y="348" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">Render · MongoDB Atlas</text>
+<text x="437" y="373" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">AWS (EC2, S3, IAM)</text>
+<text x="437" y="398" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">Docker · Docker Compose</text>
+<text x="437" y="423" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">SSH</text>
 <rect x="794" y="268" width="357" height="210" rx="10" fill="#1B202B" stroke="#2B3240" stroke-width="1.3"/>
 <rect x="794" y="290" width="3" height="26" fill="#8C9BFF"/>
-<text x="816" y="310" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#E8ECF2">Redes y herramientas</text>
-<text x="816" y="348" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">Cisco Packet Tracer</text>
-<text x="816" y="373" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">OSPF y telefonía IP</text>
-<text x="816" y="398" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">Git y GitHub</text>
-<text x="816" y="423" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">VS Code</text>
+<text x="816" y="310" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#E8ECF2">Agentes y herramientas</text>
+<text x="816" y="348" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">Codex como agente</text>
+<text x="816" y="373" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">Claude Code · Gentle AI</text>
+<text x="816" y="398" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">OpenCode · Git · GitHub</text>
+<text x="816" y="423" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9AA4B4">VS Code · Windows · macOS</text>
 </svg>
