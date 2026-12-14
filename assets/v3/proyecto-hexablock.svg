@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="250" viewBox="0 0 590 250">
+<defs><clipPath id="clip"><rect width="590" height="250" rx="14"/></clipPath></defs>
+<g clip-path="url(#clip)"><rect width="590" height="250" fill="#141821"/><rect width="590" height="4" fill="#8C9BFF"/></g>
+<rect x="0.75" y="0.75" width="588.5" height="248.5" rx="13.5" fill="none" stroke="#2B3240" stroke-width="1.5"/>
+<g font-family="system-ui, Helvetica, Arial, sans-serif"><text x="30" y="44" font-size="13" font-weight="600" fill="#8C9BFF" letter-spacing="0.6">SOFTWARE · BACKEND Y PRUEBAS</text><text x="560" y="44" text-anchor="end" font-size="13" fill="#6B7586">dic 2026</text>
+<text x="30" y="84" font-size="25" font-weight="700" fill="#E8ECF2">HexaBlock Suite</text>
+<text x="30" y="120" font-size="16" fill="#9AA4B4">Backend completo y pruebas de cliente y servidor.</text>
+<text x="30" y="144" font-size="16" fill="#9AA4B4">Clean Architecture, SOLID y autenticación JWT.</text>
+<text x="30" y="168" font-size="16" fill="#9AA4B4">Despliegue en Render y MongoDB Atlas.</text>
+<rect x="30" y="196" width="72" height="28" rx="6" fill="#1B202B" stroke="#2B3240" stroke-width="1.3"/><text x="66" y="215" text-anchor="middle" font-size="14" fill="#9AA4B4">NestJS</text>
+<rect x="110" y="196" width="79" height="28" rx="6" fill="#1B202B" stroke="#2B3240" stroke-width="1.3"/><text x="149.5" y="215" text-anchor="middle" font-size="14" fill="#9AA4B4">TypeScript</text>
+<rect x="197" y="196" width="93" height="28" rx="6" fill="#1B202B" stroke="#2B3240" stroke-width="1.3"/><text x="243.5" y="215" text-anchor="middle" font-size="14" fill="#9AA4B4">MongoDB</text>
+<rect x="298" y="196" width="107" height="28" rx="6" fill="#1B202B" stroke="#2B3240" stroke-width="1.3"/><text x="351.5" y="215" text-anchor="middle" font-size="14" fill="#9AA4B4">Jest</text>
+</g></svg>
